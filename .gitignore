@@ -1,0 +1,11 @@
+# venv files
+
+venv/ 
+
+
+#macOS desktop configs
+.DS_Store
+
+# python cache
+
+./project/__pycache__
