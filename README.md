@@ -1,3 +1,15 @@
+
+# How to run
+
+```bash
+
+    source venv/bin/activate
+    cd project
+    python3 face.py
+
+```
+
+
 # Face recognition with a compact Convolutional Neural Network on an embedded device
  Student: Beldi Darius Vlad <br>
  Country: China
