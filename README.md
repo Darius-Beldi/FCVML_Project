@@ -2,9 +2,11 @@
 # How to run
 
 ```bash
-
+    # activate the virtual environment
     source venv/bin/activate
+    # change the active directory
     cd project
+    # run the script 
     python3 face.py
 
 ```
